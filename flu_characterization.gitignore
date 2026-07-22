@@ -1,0 +1,43 @@
+# R files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rbuildignore
+.Rprofile
+
+# R package check
+*.Rcheck/
+
+# RStudio
+*.Rproj
+.rs.*
+.Rproj.user/
+
+# Generated output
+*.csv
+!HA_dat_4_var.csv
+!NA_dat_4_var.csv
+
+# R model files
+*.rda
+*.rds
+*.Rda
+*.Rds
+
+# Excel output
+*.xlsx
+
+# Temporary files
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Knitr and R Markdown default files
+*.log
+*.aux
+*.out
+*.synctex.gz
